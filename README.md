@@ -1,9 +1,9 @@
 # Olá, eu sou o Johnny Marcos 👋
 
-Formado em Análise e Desenvolvimento de Sistemas, com experiência em atendimento ao cliente, suporte técnico e operações. Busco uma oportunidade remota em **suporte de TI / suporte a software** — e uso desenvolvimento para entender o sistema por dentro e resolver problema com mais profundidade.
+Formado em Análise e Desenvolvimento de Sistemas e técnico em eletrônica, com experiência em telecomunicações, redes e atendimento ao cliente — Serede/Oi e 5Stars Telecom, com instalação, configuração e manutenção de redes metálicas e fibra óptica. Busco uma oportunidade remota em **suporte de TI / suporte a software** — e uso desenvolvimento para entender o sistema por dentro e resolver problema com mais profundidade.
 
 ## O que eu faço
-- Suporte técnico e atendimento ao cliente
+- Suporte técnico, redes e atendimento ao cliente
 - Projetos web com Python, JavaScript, HTML/CSS e Firebase
 - Automação e integrações (APIs, WhatsApp, QR Code)
 - Redes e nuvem: Cisco Networking Basics e AWS Academy Cloud Foundations
