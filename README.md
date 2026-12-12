@@ -17,10 +17,10 @@ Busco uma oportunidade **100% remota em suporte de TI / suporte a software**. Us
 
 | Projeto | O que é | Links |
 |---|---|---|
-| **VagaCerta AI** | Análise de compatibilidade entre currículo e vaga com IA (Python/FastAPI, Firebase, Google Gemini) | [Código](https://github.com/johnnywiick/vagacerta-ai) |
+| **VagaCerta AI** | Análise de compatibilidade entre currículo e vaga com IA (Python/FastAPI, Firebase, Google Gemini) | [Código](https://github.com/johnnywiick/vagacerta-ai) · [Site](https://vagacerta-ai.up.railway.app) |
 | **QR Code Studio** | Criação de QR Codes para WhatsApp, Pix e Wi-Fi | [Código](https://github.com/johnnywiick/gerador-qrcode) · [Site](https://johnnywiick.github.io/gerador-qrcode/) |
-| **Radar Loja 482** | Monitoramento de preços e estoque a partir de planilhas, com alertas | [Código](https://github.com/johnnywiick/radar-loja-482) · [Site](https://johnnywiick.github.io/radar-loja-482/) |
-| **Cantarino Barber** | Sistema de agendamento para barbearia, com agenda, financeiro, Firebase e WhatsApp | [Código](https://github.com/johnnywiick/cantarino-barber) · [Site](https://www.barbeariacantarino.com/) |
+| **Radar Loja 482** | Sistema de prevenção de perdas: registro e monitoramento de ocorrências de RFID, com dashboard e relatórios | [Código](https://github.com/johnnywiick/radar-loja-482) · [Site](https://johnnywiick.github.io/radar-loja-482/) |
+| **Cantarino Barber** | Site institucional de barbearia com catálogo de serviços e agendamento online | [Código](https://github.com/johnnywiick/cantarino-barber) · [Site](https://www.barbeariacantarino.com/) |
 | **Portfólio** | Projetos web, automação e integrações | [Código](https://github.com/johnnywiick/meu_portfolio) · [Site](https://johnnywiick.github.io/meu_portfolio/) |
 | **Casa de Vó** | Site da Casa de Vó — Confeitaria Artesanal | [Código](https://github.com/johnnywiick/casadevo) |
 
