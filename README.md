@@ -1,19 +1,37 @@
 # Olá, eu sou o Johnny Marcos 👋
 
-Formado em Análise e Desenvolvimento de Sistemas e técnico em eletrônica, com experiência em telecomunicações, redes e atendimento ao cliente — Serede/Oi e 5Stars Telecom, com instalação, configuração e manutenção de redes metálicas e fibra óptica. Busco uma oportunidade remota em **suporte de TI / suporte a software** — e uso desenvolvimento para entender o sistema por dentro e resolver problema com mais profundidade.
+Formado em **Análise e Desenvolvimento de Sistemas** (Estácio, 2024) e técnico em eletrônica, com experiência em telecomunicações, redes e atendimento ao cliente — **Serede/Oi** e **5Stars Telecom**, com instalação, configuração e manutenção de redes metálicas e fibra óptica, modems, roteadores e decodificadores.
+
+Busco uma oportunidade **100% remota em suporte de TI / suporte a software**. Uso o desenvolvimento para entender o sistema por dentro e resolver o problema com mais profundidade — não só fechar o chamado.
+
+📍 Barbacena/MG, Brasil · 💼 Aberto a oportunidades remotas · 🗣️ Português nativo, inglês básico (leitura)
 
 ## O que eu faço
-- Suporte técnico, redes e atendimento ao cliente
-- Projetos web com Python, JavaScript, HTML/CSS e Firebase
-- Automação e integrações (APIs, WhatsApp, QR Code)
-- Redes e nuvem: Cisco Networking Basics e AWS Academy Cloud Foundations
+
+- **Suporte técnico e atendimento ao cliente** — diagnóstico, configuração de equipamentos e redes, acompanhamento até a resolução
+- **Redes** — fibra óptica e rede metálica, modems, roteadores e dispositivos de rede
+- **Projetos web** — Python/FastAPI, JavaScript, HTML/CSS, Firebase e SQLite
+- **Automação e integrações** — APIs, WhatsApp, QR Code e planilhas
 
 ## Projetos em destaque
-- **VagaCerta AI** — análise de compatibilidade entre currículo e vaga com IA (Python/FastAPI, Firebase, Google Gemini)
-- **QR Code Studio** — criação de QR Codes para WhatsApp, Pix e Wi-Fi
-- **Radar Loja 482** — monitoramento de preços e estoque a partir de planilhas, com alertas
-- **Cantarino Barber** — sistema de agendamento para barbearia com agenda, financeiro, Firebase e WhatsApp
+
+| Projeto | O que é | Links |
+|---|---|---|
+| **VagaCerta AI** | Análise de compatibilidade entre currículo e vaga com IA (Python/FastAPI, Firebase, Google Gemini) | [Código](https://github.com/johnnywiick/vagacerta-ai) |
+| **QR Code Studio** | Criação de QR Codes para WhatsApp, Pix e Wi-Fi | [Código](https://github.com/johnnywiick/gerador-qrcode) · [Site](https://johnnywiick.github.io/gerador-qrcode/) |
+| **Radar Loja 482** | Monitoramento de preços e estoque a partir de planilhas, com alertas | [Código](https://github.com/johnnywiick/radar-loja-482) · [Site](https://johnnywiick.github.io/radar-loja-482/) |
+| **Cantarino Barber** | Sistema de agendamento para barbearia, com agenda, financeiro, Firebase e WhatsApp | [Código](https://github.com/johnnywiick/cantarino-barber) · [Site](https://www.barbeariacantarino.com/) |
+| **Portfólio** | Projetos web, automação e integrações | [Código](https://github.com/johnnywiick/meu_portfolio) · [Site](https://johnnywiick.github.io/meu_portfolio/) |
+| **Casa de Vó** | Site da Casa de Vó — Confeitaria Artesanal | [Código](https://github.com/johnnywiick/casadevo) |
+
+## Formação e cursos
+
+- **Análise e Desenvolvimento de Sistemas** — Estácio (2024)
+- **Conceitos Básicos de Redes** — Cisco Networking Academy (2026)
+- **Computação em Nuvem | AWS Discovery Day** — Ka Solution (2023)
+- **Microsoft Excel 2016 Avançado**, **Fundamentos de TI: Hardware e Software** e **Fundamentos de IA no Azure** — Escola Virtual (2026)
 
 ## Contato
-- LinkedIn: https://www.linkedin.com/in/johnnymarcos2013/
+
+- LinkedIn: [linkedin.com/in/johnnymarcos2013](https://www.linkedin.com/in/johnnymarcos2013/)
 - Barbacena/MG, Brasil — trabalho remoto
