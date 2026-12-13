@@ -22,6 +22,7 @@ Busco uma oportunidade **100% remota em suporte de TI / suporte a software**. Us
 | **Radar Loja 482** | Sistema de prevenção de perdas: registro e monitoramento de ocorrências de RFID, com dashboard e relatórios | [Código](https://github.com/johnnywiick/radar-loja-482) · [Site](https://johnnywiick.github.io/radar-loja-482/) |
 | **Cantarino Barber** | Site institucional de barbearia com catálogo de serviços e agendamento online | [Código](https://github.com/johnnywiick/cantarino-barber) · [Site](https://www.barbeariacantarino.com/) |
 | **Portfólio** | Projetos web, automação e integrações | [Código](https://github.com/johnnywiick/meu_portfolio) · [Site](https://johnnywiick.github.io/meu_portfolio/) |
+| **Dev.johnn** | Página de vendas do serviço de página online e sistema para comércios locais, com demonstração clicável e calculadora de comissão | [Código](https://github.com/johnnywiick/dev-johnn) · [Site](https://dev-johnn.vercel.app) |
 | **Casa de Vó** | Site da Casa de Vó — Confeitaria Artesanal | [Código](https://github.com/johnnywiick/casadevo) |
 
 ## Formação e cursos
